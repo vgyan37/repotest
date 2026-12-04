@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-03T06:09:36.934297+00:00",
+  "generated_at": "2026-12-04T14:19:07.693158+00:00",
   "sample_size": 100,
   "medians": {
-    "commits30": 60.0,
+    "commits30": 65.5,
     "daysInactive": 1,
     "contributors": 98,
-    "closeRate": 0.3333,
+    "closeRate": 0.2903,
     "relFreq": 6.79,
-    "avgClose": 0.58,
-    "avgComments": 0.8,
-    "fehlerProd": 0.0361,
+    "avgClose": 0.44,
+    "avgComments": 0.79,
+    "fehlerProd": 0.0364,
     "forkRatio": 0.1331,
-    "starsTage": 98.7925
+    "starsTage": 98.7545
   },
   "top_languages": [
     [
@@ -35,11 +35,11 @@
       4
     ],
     [
-      "Shell",
+      "C++",
       4
     ],
     [
-      "C++",
+      "Shell",
       4
     ],
     [
