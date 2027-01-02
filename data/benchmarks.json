@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T14:28:28.366568+00:00",
+  "generated_at": "2027-01-02T13:01:44.938791+00:00",
   "sample_size": 100,
   "medians": {
-    "commits30": 78.0,
+    "commits30": 78.5,
     "daysInactive": 1.0,
     "contributors": 98,
-    "closeRate": 0.25,
+    "closeRate": 0.2,
     "relFreq": 7.73,
-    "avgClose": 0.5,
-    "avgComments": 0.8,
-    "fehlerProd": 0.0134,
+    "avgClose": 0.36,
+    "avgComments": 0.7,
+    "fehlerProd": 0.0093,
     "forkRatio": 0.1251,
-    "starsTage": 104.329
+    "starsTage": 104.337
   },
   "top_languages": [
     [
